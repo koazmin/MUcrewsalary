@@ -1,0 +1,127 @@
+.container {
+    padding: 1.5rem;
+    max-width: 800px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--secondary)) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: white;
+    box-shadow: 0 0 15px hsla(var(--primary), 0.3);
+}
+
+.mainCard {
+    /* Main container is now a single column, no glass wrapper around everything needed */
+    width: 100%;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.monthSelector {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: hsla(var(--primary), 0.1);
+    border: 1px solid hsla(var(--primary), 0.2);
+    border-radius: var(--radius-full);
+    color: hsl(var(--primary));
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: var(--transition-fast);
+    cursor: pointer;
+}
+
+.monthSelector:hover {
+    background: hsla(var(--primary), 0.2);
+}
+
+.historyDropdown {
+    position: absolute;
+    top: 120%;
+    left: 0;
+    width: 200px;
+    background: hsl(var(--bg-secondary));
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius-md);
+    padding: 0.5rem;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    z-index: 50;
+    max-height: 300px;
+    overflow-y: auto;
+    animation: slideDown 0.2s ease-out;
+}
+
+.historyItem {
+    width: 100%;
+    text-align: left;
+    padding: 0.75rem 0.5rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.875rem;
+    color: hsl(var(--text-secondary));
+    transition: background-color 0.2s;
+}
+
+.historyItem:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+}
+
+.historyItemActive {
+    background: hsla(var(--primary), 0.1);
+    color: hsl(var(--primary));
+}
+
+.listGrid {
+    display: grid;
+    /* Determine column count based on available width, but default to simple listing */
+    gap: 1.25rem;
+}
+
+.listItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px dashed hsla(var(--text-secondary), 0.2);
+    padding-bottom: 0.5rem;
+}
+
+.listItem:last-child {
+    border-bottom: none;
+}
+
+.listLabel {
+    color: hsl(var(--text-secondary));
+    font-size: 0.875rem;
+}
+
+.listValue {
+    font-weight: 500;
+    color: hsl(var(--text-primary));
+    font-size: 1rem;
+    text-align: right;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}

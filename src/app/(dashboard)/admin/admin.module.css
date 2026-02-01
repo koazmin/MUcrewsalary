@@ -1,0 +1,130 @@
+.container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.card {
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    margin-bottom: 2rem;
+}
+
+.uploadZone {
+    border: 2px dashed var(--border);
+    border-radius: var(--radius-md);
+    padding: 3rem;
+    text-align: center;
+    cursor: pointer;
+    transition: var(--transition-fast);
+    background: hsla(var(--bg-primary), 0.3);
+}
+
+.uploadZone:hover {
+    border-color: hsl(var(--primary));
+    background: hsla(var(--primary), 0.05);
+}
+
+.uploadText {
+    margin-top: 1rem;
+    color: hsl(var(--text-secondary));
+}
+
+.previewTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 0.875rem;
+}
+
+.previewTable th {
+    text-align: left;
+    padding: 1rem;
+    color: hsl(var(--text-secondary));
+    border-bottom: 1px solid var(--border);
+}
+
+.previewTable td {
+    padding: 1rem;
+    border-bottom: 1px solid hsla(var(--border), 0.5);
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.button {
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-md);
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.primaryButton {
+    background: hsl(var(--primary));
+    color: hsl(var(--bg-primary));
+}
+
+.primaryButton:hover {
+    background: hsl(var(--primary-hover));
+}
+
+.secondaryButton {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: hsl(var(--text-primary));
+}
+
+.secondaryButton:hover {
+    background: hsla(var(--text-primary), 0.05);
+}
+
+.logoutButton {
+    padding: 0.5rem 1rem;
+    background: transparent;
+    border: 1px solid var(--border);
+    color: hsl(var(--text-secondary));
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.logoutButton:hover {
+    color: hsl(0, 80%, 60%);
+    border-color: hsla(0, 80%, 60%, 0.3);
+}
+
+.sectionTitle {
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: hsl(var(--text-secondary));
+    margin-bottom: 0.5rem;
+}
+
+.statValue {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
